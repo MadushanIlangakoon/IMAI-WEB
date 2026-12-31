@@ -1,0 +1,17 @@
+:root {
+  --primary: #101b3b;
+  --secondary: #192b50;
+  --accent: #d51e46;
+  --cyan: #27c5d8;
+  --white: #ffffff;
+  --light: #f4f7fb;
+  --dark-text: #18213a;
+  --body-text: #66718a;
+  --border: #e3e8f0;
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --container-width: 1200px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --shadow-soft: 0 10px 35px rgba(16, 27, 59, .07);
+}

@@ -1,0 +1,15 @@
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); color: var(--primary); line-height: 1.25; }
+p { color: var(--body-text); }
+.section-label, .section-tag {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.section-heading { max-width: 720px; margin: 0 auto 50px; text-align: center; }
+.section-heading h2 { margin-bottom: 16px; font-size: clamp(32px, 4vw, 46px); font-weight: 800; }
+.section-heading h2 span { color: #168ca5; }
+.section-heading > p { font-size: 13px; }

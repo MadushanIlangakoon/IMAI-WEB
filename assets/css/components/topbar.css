@@ -1,0 +1,10 @@
+.top-bar { background: var(--accent); color: var(--white); font-size: 11px; }
+.top-bar-content { min-height: 34px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.top-bar-content > p { color: var(--white); }
+.top-links { display: flex; align-items: center; gap: 25px; }
+.top-links a { color: var(--white); opacity: .9; transition: .3s; }
+.top-links a:hover { opacity: .65; }
+@media (max-width: 760px) {
+  .top-bar-content { justify-content: center; text-align: center; }
+  .top-links { display: none; }
+}
