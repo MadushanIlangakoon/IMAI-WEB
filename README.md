@@ -25,3 +25,5 @@ Open the folder in VS Code and use the Live Server extension, or open `index.htm
 ## GitHub Pages
 
 Publish the repository from the `main` branch and root folder using GitHub Pages settings.
+
+GitHub Pages deployment refresh.
