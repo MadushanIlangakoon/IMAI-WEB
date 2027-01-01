@@ -1,8 +1,5 @@
-<svg width="326" height="237" viewBox="0 0 326 237" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <rect width="48" height="48" fill="white"/>
-<path d="M230.267 11.6895L316.267 38.6895L303.267 165.69L230.267 228.69L157.267 165.69L144.267 38.6895L230.267 11.6895Z" fill="#101B3B"/>
-<path d="M202.834 104.19V69.8895H210.772V104.19H202.834ZM218.912 104.19V69.8895H225.478L240.08 94.0955H236.601L250.958 69.8895H257.475L257.573 104.19H250.125L250.076 81.3065H251.448L239.982 100.564H236.405L224.694 81.3065H226.36V104.19H218.912Z" fill="#27C5D8"/>
-<path d="M202.826 163.689L218.114 129.389H225.954L241.291 163.689H232.961L220.417 133.407H223.553L210.96 163.689H202.826ZM210.47 156.34L212.577 150.312H230.217L232.373 156.34H210.47ZM244.849 163.689V129.389H252.787V163.689H244.849Z" fill="white"/>
 <rect x="5.56567" y="1.68469" width="36.8688" height="44.6306" fill="url(#pattern0_11_8)"/>
 <defs>
 <pattern id="pattern0_11_8" patternContentUnits="objectBoundingBox" width="1" height="1">
