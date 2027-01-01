@@ -1,6 +1,6 @@
-# IAAS Website
+# IMAI Website
 
-A static multi-page website for the proposed Institute of Intelligent Technology and Systems (IAAS).
+A static multi-page website for the proposed Institute of Management and Artificial Intelligence (IMAI).
 
 ## Structure
 
@@ -17,7 +17,7 @@ Open the folder in VS Code and use the Live Server extension, or open `index.htm
 
 ## Before publishing
 
-1. Replace `hello@iaas.example` with a verified institutional email address.
+1. Replace `hello@imai.example` with a verified institutional email address.
 2. Confirm all programme, accreditation and partnership statements before publishing.
 3. Test all pages at desktop and mobile widths.
 4. Keep the shared CSS import order as provided in each HTML file.
