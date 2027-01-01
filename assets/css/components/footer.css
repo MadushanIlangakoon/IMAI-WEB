@@ -1,6 +1,8 @@
 .footer { background: var(--primary); color: var(--white); }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 40px; padding: 65px 0 55px; }
 .footer-logo .logo-text h2 { color: var(--white); }
+/* Keep the existing shield mark visible against the dark footer. */
+.footer .footer-logo .logo-symbol { background: var(--secondary); }
 .footer-logo .logo-text p { color: #aab7cb; }
 .footer-about > p { font-size: 12px; color: #aab7cb; margin-top: 20px; max-width: 250px; }
 .footer-links h3, .footer-contact h3 { font: 700 13px var(--font-heading); margin-bottom: 20px; color: var(--white); }
