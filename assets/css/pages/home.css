@@ -43,6 +43,9 @@
 .element-one { top: 25px; left: 5%; }
 .element-two { right: 0; top: 45%; }
 .element-three { bottom: 30px; left: 20%; }
+.element-four { top: 25px; right: 7%; }
+.element-five { bottom: 30px; right: 7%; }
+.element-six { top: 55%; left: 0; }
 
 /* ACADEMIC AREAS */
 .academic-section { padding: 100px 0; background: var(--white); }
