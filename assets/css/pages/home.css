@@ -21,7 +21,10 @@
 .hero h1 span { display: block; color: var(--cyan); }
 .hero-text > p { color: #c3d0e1; font-size: 15px; max-width: 540px; margin: 25px 0 32px; }
 .hero-buttons { display: flex; align-items: center; gap: 18px; }
-.hero-visual { height: 390px; position: relative; display: grid; place-items: center; }
+.hero-visual {
+  width: 100%; max-width: 560px; height: 440px; margin-inline: auto;
+  position: relative; display: grid; place-items: center; isolation: isolate;
+}
 .ai-circle {
   width: 260px; height: 260px; border-radius: 50%; border: 1px solid var(--cyan);
   display: grid; place-items: center;
@@ -36,16 +39,17 @@
 .circle-inner h2 { font: 800 48px var(--font-heading); letter-spacing: 5px; color: var(--white); }
 .circle-inner p { max-width: 155px; margin-top: 8px; font-size: 6px; line-height: 1.5; letter-spacing: 1px; text-align: center; color: var(--cyan); }
 .floating-element {
-  position: absolute; background: var(--secondary); border: 1px solid var(--cyan);
-  color: var(--cyan); padding: 12px 19px; font-size: 10px; font-weight: 800;
+  position: absolute; z-index: 2; white-space: nowrap;
+  background: rgba(16, 35, 67, .94); border: 1px solid var(--cyan);
+  color: var(--cyan); padding: 12px 17px; font-size: 10px; font-weight: 800;
   letter-spacing: 1px; box-shadow: 0 10px 25px rgba(0,0,0,.2);
 }
-.element-one { top: 25px; left: 5%; }
-.element-two { right: 0; top: 45%; }
-.element-three { bottom: 30px; left: 20%; }
-.element-four { top: 25px; right: 0; }
-.element-five { bottom: 30px; right: 0; }
-.element-six { top: 25px; left: 42%; }
+.element-one { top: 15%; left: 0; }
+.element-six { top: 0; left: 50%; transform: translateX(-50%); }
+.element-four { top: 15%; right: 0; }
+.element-two { top: 50%; right: 0; transform: translateY(-50%); }
+.element-three { bottom: 8%; left: 7%; }
+.element-five { bottom: 8%; right: 7%; }
 
 /* ACADEMIC AREAS */
 .academic-section { padding: 100px 0; background: var(--white); }
@@ -132,7 +136,11 @@
   .hero-content { grid-template-columns: 1fr; padding-top: 45px; }
   .hero-text { padding: 20px 0; }
   .hero h1 { font-size: 42px; }
-  .hero-visual { height: 300px; }
+  .hero-visual { height: 350px; max-width: 540px; }
+  .ai-circle { width: 230px; height: 230px; }
+  .circle-inner { width: 182px; height: 182px; }
+  .circle-inner h2 { font-size: 42px; }
+  .floating-element { padding: 10px 12px; font-size: 9px; }
   .academic-section, .about-section, .partnership-section, .news-section { padding: 70px 0; }
   .about-container { grid-template-columns: 1fr; gap: 35px; }
   .about-content h2 { font-size: 34px; }
@@ -144,7 +152,17 @@
 @media (max-width: 480px) {
   .hero h1 { font-size: 35px; }
   .hero-buttons { align-items: flex-start; flex-direction: column; }
-  .hero-visual { transform: scale(.85); }
+  .hero-visual { height: 285px; transform: none; }
+  .ai-circle { width: 174px; height: 174px; }
+  .circle-inner { width: 138px; height: 138px; }
+  .circle-inner h2 { font-size: 34px; letter-spacing: 3px; }
+  .floating-element { padding: 8px 9px; font-size: 8px; letter-spacing: .5px; }
+  .element-one { top: 16%; left: 0; }
+  .element-six { top: 0; }
+  .element-four { top: 16%; right: 0; }
+  .element-two { top: 52%; right: 0; }
+  .element-three { bottom: 5%; left: 0; }
+  .element-five { bottom: 5%; right: 0; }
   .academic-grid { grid-template-columns: 1fr; }
   .academic-card { min-height: auto; }
   .section-heading h2 { font-size: 32px; }
